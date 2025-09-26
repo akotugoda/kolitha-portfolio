@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kolitha Kotugoda — Engineering & Reliability</title>
+  <meta name="description" content="Portfolio of Kolitha Kotugoda — Maintenance & Reliability, Digital Transformation, Warehouse & Operations.">
+  <style>
+    :root{
+      --bg:#0b1220; --panel:#10192e; --muted:#b5c0d0; --text:#e8eefc;
+      --accent:#3b82f6; --accent-2:#60a5fa; --chip:#162341;
+      --ring: rgba(59,130,246,0.35); --max: 1040px; --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0a1020 0%, #0b1220 40%, #0f1830 100%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:var(--max);margin-inline:auto;padding:24px}
+    .hero{
+      display:grid;gap:12px;align-items:center;grid-template-columns:120px 1fr;
+      padding:24px;border:1px solid rgba(255,255,255,0.08);background:linear-gradient(180deg,#0f1a34 0%, #0f1830 100%);border-radius:var(--radius);box-shadow:var(--shadow)
+    }
+    .avatar{
+      width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center;
+      border:none;box-shadow:none;margin:0;padding:0;display:block;
+    }
+    h1{margin:0;font-size:28px;line-height:1.15;letter-spacing:.3px}
+    .subtitle{color:var(--muted);margin-top:6px}
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.12);
+      background:linear-gradient(180deg, #1b2646, #13213f);color:var(--text);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)
+    }
+    .btn:hover{border-color:rgba(255,255,255,0.25)}
+    .btn.primary{background:linear-gradient(180deg, var(--accent), var(--accent-2)); color:#051028; font-weight:700; border:none}
+    .grid{display:grid;gap:16px}
+    @media(min-width:900px){ .grid-2{grid-template-columns: 1fr 1fr} .grid-3{grid-template-columns: repeat(3,1fr)} }
+    section{margin-top:24px}
+    .card{padding:20px;border-radius:var(--radius);background:linear-gradient(180deg,#101a34,#0f1830);border:1px solid rgba(255,255,255,0.08); box-shadow:var(--shadow)}
+    .card h3{margin:0 0 8px}
+    .chipset{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .chip{padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-size:13px}
+    .kpi{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .pill{padding:6px 10px;border-radius:999px;background:#0c1a34;border:1px solid rgba(255,255,255,0.06);font-size:13px}
+    .list{margin:0;padding-left:18px} .list li{margin:6px 0}
+    .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
+    .tag{font-size:12px;color:var(--muted);padding:4px 8px;border-radius:999px;background:#0d1c39;border:1px solid rgba(255,255,255,0.06)}
+    .title{display:flex;align-items:center;gap:10px}
+    .title small{color:var(--muted);font-weight:400}
+    .timeline{position:relative;padding-left:20px}
+    .timeline::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:linear-gradient(#234,#468)}
+    .step{position:relative;margin:12px 0 12px 0}
+    .step::before{content:"";position:absolute;left:-2px;top:.4em;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--ring)}
+    footer{margin:32px 0 10px;color:var(--muted);text-align:center;font-size:14px}
+    :focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:10px}
+    .links{display:flex;gap:10px;flex-wrap:wrap}
+    .links a{padding:8px 12px;background:transparent;border:1px dashed rgba(255,255,255,0.15);border-radius:10px}
+    @media(max-width:640px){ .hero{grid-template-columns:1fr} .avatar{justify-self:center} }
+    .cv-embed{width:100%; height:780px; border:none; border-radius:12px; background:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero" role="banner">
+      <img src="kolitha-portrait.jpg" alt="Portrait of Kolitha Kotugoda" class="avatar" width="120" height="120" />
+      <div>
+        <h1>Kolitha Kotugoda</h1>
+        <div class="subtitle">Engineering • Maintenance & Reliability • Digital Transformation</div>
+        <div class="cta" role="navigation" aria-label="primary">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="mailto:kolitha.kotugoda@gmail.com">Email Me</a>
+          <a class="btn" href="#cv">Download CV</a>
+        </div>
+      </div>
+    </header>
+
+    <section aria-labelledby="about">
+      <div class="card">
+        <div class="title"><h2 id="about" style="margin:0">Professional Summary</h2> <small>Auckland, New Zealand</small></div>
+        <p>Engineering & Operations professional with 19+ years across maintenance & reliability, asset management, and warehouse operations. Experienced in building disciplined teams, improving OEE, reducing downtime, and delivering data-led improvements using SAP (MM/PM), Power BI, and Power Apps. Strong HSE focus and continuous improvement mindset.</p>
+        <div class="chipset" aria-label="core skills">
+          <span class="chip">Reliability (RCM, TPM)</span>
+          <span class="chip">Asset Management</span>
+          <span class="chip">Planning & Scheduling</span>
+          <span class="chip">SAP MM / PM</span>
+          <span class="chip">Power BI / Power Apps</span>
+          <span class="chip">Lean / CI</span>
+          <span class="chip">HSE Leadership</span>
+          <span class="chip">Stakeholder Management</span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected Projects & Deliverables</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Energy Management Programme</h3>
+          <ul class="list">
+            <li>Introduced metering strategy, awareness program, and shop-floor visuals for energy KPIs.</li>
+            <li>Implemented capacitor bank upgrades lowering kVA demand and energy costs.</li>
+            <li>Delivered an <em>Energy Dashboard</em> in Power BI and a deviation-flagging Power App.</li>
+          </ul>
+          <div class="kpi">
+            <span class="pill">Lower kVA demand</span>
+            <span class="pill">Reduced energy spend</span>
+            <span class="pill">Faster variance response</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Reliability & Maintenance Excellence</h3>
+          <ul class="list">
+            <li>Aligned roadmap to <strong>RCM</strong> and <strong>TPM</strong>; embedded weekly PS (planning & scheduling).</li>
+            <li>Defined KPIs & a loss-tree to reduce downtime events year-on-year toward a 50% cut by 2030.</li>
+            <li>Optimised spares & stores governance with SAP-backed standard work.</li>
+          </ul>
+          <div class="kpi">
+            <span class="pill">↑ MTBF / asset uptime</span>
+            <span class="pill">↑ PM compliance</span>
+            <span class="pill">↓ Repeat failures</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Digital Uplift & Capability</h3>
+          <ul class="list">
+            <li>Drove Digital learning completion across plant (Starter / Transformer and Quality 4.0).</li>
+            <li>Mentored Power BI dashboards and a Power App for energy deviations.</li>
+            <li>Promoted data culture: Data Lakes, Vocabulary, and Quality 4.0 concepts.</li>
+          </ul>
+          <div class="kpi">
+            <span class="pill">↑ Analytics adoption</span>
+            <span class="pill">↑ Training hours</span>
+            <span class="pill">↑ Decision speed</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Professional Diploma in International Business</h3>
+          <ul class="list">
+            <li>SCQF Level 11 (Master’s level) — 120 credits</li>
+            <li>Scottish Qualifications Authority (SQA)</li>
+            <li>Provider: London School of Commerce (LSC), London</li>
+            <li>Date: February 2022</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>National Certificate for Industrial Technicians — Electrical & Electronic (Year 1)</h3>
+          <ul class="list">
+            <li>Technical College Ratmalana — 2003</li>
+            <li>Core subjects: Electrical Principles, Testing & Measurement, Analogue & Digital Electronics, Engineering Fundamentals/Maths/Drawing, Installation & Safety, English.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" aria-labelledby="cvtitle">
+      <h2 id="cvtitle">CV</h2>
+      <div class="card">
+        <div class="links" style="margin-top:8px">
+          <a class="btn" href="cv.pdf" download>Download CV (PDF)</a>
+          <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Open CV in browser</a>
+        </div>
+        <div style="margin-top:12px">
+          <iframe class="cv-embed" src="cv.pdf#view=FitH" title="CV PDF"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <div class="card">
+        <div class="row">
+          <strong>Email:</strong> <a href="mailto:kolitha.kotugoda@gmail.com">kolitha.kotugoda@gmail.com</a>
+          <span class="tag">Auckland, New Zealand</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>© <span id="y"></span> Kolitha Kotugoda — Built with HTML & CSS.</footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
